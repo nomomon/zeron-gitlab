@@ -1,0 +1,53 @@
+{
+  "commands": [
+    "glab",
+    "git"
+  ],
+  "description": "Your sessions' merge requests: each one's state beside its title in the sidebar and hover card, the merge request itself in a chat's panel, and a board of a project's open merge requests. Talks to GitLab through glab, as you're signed in to it.",
+  "entry": "init.luau",
+  "icon": "icon.svg",
+  "id": "gitlab",
+  "name": "GitLab",
+  "permissions": [
+    "ui.add",
+    "sessions.read",
+    "files.read",
+    "panel.tabs",
+    "navigate",
+    "links.open",
+    "pages.add",
+    "network",
+    "commands",
+    "clipboard"
+  ],
+  "settings": [
+    {
+      "default": "",
+      "description": "Hosts besides gitlab.com whose remotes are GitLab projects, separated by commas, such as git.example.com. Hosts with \"gitlab\" in their name are found without this. Sign in to each with glab auth login --hostname <host>.",
+      "id": "hosts",
+      "kind": "text",
+      "label": "Self-managed GitLab hosts",
+      "placeholder": "git.example.com"
+    }
+  ],
+  "signature": {
+    "files": {
+      "README.md": "5dd269495b98389b7a6120df19652cc7ca09a762bbaf2c9596a85d2718ca8b38",
+      "badge.luau": "10d7ff7cd56e96398169ced0e998775be46d29095693ffda8e537734f3ae79a9",
+      "board.luau": "860614fd0e520b71e8b37902dfc2930f788a1224fcb7bee4f5a860c1ed2e7564",
+      "card_row.luau": "093d3fd2d112ce35b48663ec2261e9b5d3c93172837df1134fd610f12adc5388",
+      "glab.luau": "d64c563652dd7ba91eaf6824acba9b6a3eb58a58640e7d5b1f657618089be9ca",
+      "icon.svg": "eebdb2a59d1a17a03073dc667acfac2c6da2914de36cf51c9f256a1dc1b507be",
+      "init.luau": "10232a8971d78187777ea5cc0cba4d851be026eebaa9c47323c04779f32f8ceb",
+      "locales/en.json": "6fc111a0d02f18ae545d052085a00b957dc678f16d8766844ea5df2f8d7fce3c",
+      "mrs.luau": "09bf2ffc478b8352fcf465b977c77fb33deb74d93d18f22b35b87172ef42689a",
+      "panel_row.luau": "821aea63f0a4ef7bed039387384a6513c47ff806132d3f0955d27e22b21e87b4",
+      "viewer.luau": "55b17d45826b460a0ebcaf739ae9374aa9d3bccf00ae8f58855748732b7f1ca5",
+      "watch.luau": "ddba99696f4361a2a1683652b193bbb3f4784a05ec46e566a5568505bbf86f1b",
+      "zeron.luau": "178b79b55566c9643b26181539b8e1348482179a169da98ba384cd66f3f8a483"
+    },
+    "key": "-qQHZPqt_KtznkohfndYnqzD41rXci1C49pfk8CYrBg",
+    "sig": "Xr0hh9IJd9gNpiKWw4Za7UoMxFFB44zQvGGbZ3T9tGXWx2jaLrPdG3N2GID66p01p_zuWekg0wbUtv_THQxoCg"
+  },
+  "version": "0.1.0"
+}

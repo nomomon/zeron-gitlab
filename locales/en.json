@@ -1,0 +1,189 @@
+{
+  "command": {
+    "refresh": "Refresh merge requests"
+  },
+  "page": {
+    "mrs": "Merge requests"
+  },
+  "state": {
+    "open": "open",
+    "draft": "draft",
+    "merged": "merged",
+    "closed": "closed"
+  },
+  "badge": {
+    "open": "Merge request !{number}: {title}. Open it",
+    "plain": "Merge request"
+  },
+  "panel_row": {
+    "label": "Merge request !{number}, {state}: {title}",
+    "checks": {
+      "passing": "Passed",
+      "failing": "Failed",
+      "running": "Running"
+    },
+    "checks_said": {
+      "passing": "Pipeline passed",
+      "failing": "Pipeline failed",
+      "running": "Pipeline running"
+    }
+  },
+  "glab": {
+    "no_cli": "glab, GitLab's command-line tool, isn't installed. Install it (brew install glab), then sign in with glab auth login.",
+    "sign_in": "glab isn't signed in to this GitLab. Run glab auth login (add --hostname <host> for a self-managed one).",
+    "not_found": "GitLab couldn't find that, or you can't see it.",
+    "rate_limit": "GitLab is turning requests away for now. Try again in a minute.",
+    "no_answer": "GitLab didn't answer.",
+    "unreadable": "GitLab's answer couldn't be read.",
+    "said_no": "GitLab said no."
+  },
+  "mrs": {
+    "no_folder": "This has no folder on this Mac.",
+    "no_project": "This folder's git remotes name no GitLab project.",
+    "not_mr": "That isn't a GitLab merge request's address.",
+    "not_found": "GitLab couldn't find that merge request."
+  },
+  "time": {
+    "just_now": "just now",
+    "minutes": "{n, plural, one {# minute ago} other {# minutes ago}}",
+    "hours": "{n, plural, one {# hour ago} other {# hours ago}}",
+    "days": "{n, plural, one {# day ago} other {# days ago}}"
+  },
+  "people": {
+    "someone": "someone",
+    "you": "You"
+  },
+  "viewer": {
+    "loading": "Loading",
+    "loading_mr": "Loading the merge request…",
+    "failed_title": "The merge request couldn't be loaded",
+    "try_again": "Try again",
+    "no_mr": "This tab names no merge request.",
+    "refresh": "Refresh",
+    "open_gitlab": "Open on GitLab",
+    "copy_link": "Copy link",
+    "copied": "Link copied",
+    "more": "More",
+    "busy": "Something is already on its way to GitLab.",
+    "tabs": {
+      "summary": "Summary",
+      "changes": "Changes",
+      "activity": "Activity"
+    },
+    "description": "Description",
+    "no_description": "No description.",
+    "pipeline": {
+      "none": "No pipeline",
+      "none_body": "No pipeline ran for this merge request's latest commit.",
+      "job": "Job",
+      "see_failed": "See what failed",
+      "details": "Details"
+    },
+    "approvals": {
+      "title": "Approvals",
+      "approved_by": "Approved by {names}",
+      "none_yet": "No approvals yet",
+      "left": "{n, plural, one {# more approval needed} other {# more approvals needed}}",
+      "not_required": "No approvals required",
+      "approve": "Approve",
+      "revoke": "Revoke approval"
+    },
+    "merge": {
+      "title": "Merge",
+      "merge": "Merge",
+      "auto": "Merge when pipeline succeeds",
+      "squash": "Squash commits",
+      "remove": "Delete source branch",
+      "merged_by": "Merged by {who} {when}",
+      "merged": "Merged {when}",
+      "closed": "Closed {when}",
+      "not_yours": "You can't merge this merge request.",
+      "status": {
+        "mergeable": "Ready to merge",
+        "conflict": "Has merge conflicts",
+        "broken_status": "The source branch can't be merged",
+        "ci_must_pass": "The pipeline must pass first",
+        "ci_still_running": "The pipeline is still running",
+        "discussions_not_resolved": "Threads must be resolved first",
+        "draft_status": "It's a draft",
+        "not_approved": "It needs approval first",
+        "need_rebase": "It needs a rebase",
+        "blocked_status": "Another merge request blocks it",
+        "checking": "GitLab is checking whether it can merge",
+        "unchecked": "GitLab hasn't checked whether it can merge",
+        "not_open": "It isn't open",
+        "requested_changes": "Changes were requested",
+        "jira_association_missing": "It needs a Jira issue",
+        "external_status_checks": "External status checks must pass",
+        "other": "It can't merge yet ({status})"
+      },
+      "done": "Merged.",
+      "auto_set": "It will merge when its pipeline succeeds."
+    },
+    "menu": {
+      "ready": "Mark as ready",
+      "draft": "Mark as draft",
+      "close": "Close merge request",
+      "reopen": "Reopen merge request"
+    },
+    "comment": {
+      "placeholder": "Leave a comment",
+      "send": "Comment"
+    },
+    "changes": {
+      "loading": "Loading the changes…",
+      "failed": "The changes couldn't be loaded",
+      "none_title": "No changes",
+      "none_body": "This merge request changes no files.",
+      "too_large": "This file's diff is too large to show here.",
+      "open_file": "Open on GitLab"
+    },
+    "activity": {
+      "empty_title": "Nothing said yet",
+      "empty_body": "Comments and approvals show here.",
+      "approved": "approved",
+      "unapproved": "revoked approval",
+      "on_line": "{path}:{line}",
+      "open_where": "Open {at} on GitLab"
+    }
+  },
+  "board": {
+    "title": "Merge requests",
+    "refresh": "Refresh",
+    "project": "Project",
+    "choose_project": "Choose a project",
+    "search_projects": "Search projects",
+    "hint": "Choose a project with a GitLab remote",
+    "filter": "Filter",
+    "filters": {
+      "authored": "Yours",
+      "reviewing": "Reviewing",
+      "all": "All open"
+    },
+    "search": "Search merge requests",
+    "load_more": "Load more",
+    "count": "{shown} shown",
+    "failed_title": "Merge requests couldn't be loaded",
+    "try_again": "Try again",
+    "status": {
+      "draft": "Draft",
+      "conflicts": "Merge conflicts",
+      "mergeable": "Ready to merge",
+      "comments": "{n, plural, one {# comment} other {# comments}}"
+    },
+    "empty": {
+      "choose_title": "Choose a project",
+      "choose_body": "Its open merge requests show here.",
+      "noproject_title": "No GitLab project",
+      "noproject_body": "This project's git remotes name no GitLab project. A self-managed host can be added in the plugin's settings.",
+      "nomatch_title": "Nothing matches \"{q}\"",
+      "nomatch_body": "Try other words.",
+      "authored_title": "No open merge requests of yours",
+      "authored_body": "Merge requests you open in this project show here.",
+      "reviewing_title": "Nothing to review",
+      "reviewing_body": "Merge requests waiting for your review show here.",
+      "all_title": "No open merge requests",
+      "all_body": "This project has no open merge requests."
+    }
+  }
+}
